@@ -1,30 +1,31 @@
 # Monday
-User Authentication: Everyone
+ ### User Authentication
+  All Team Members
 
 # Tuesday
-## Frontend Team
-Nathaniel, Srdan
+ ### Front End Team
+  Jake and Chris
 
-## Backend Team
-Jake, Chris
+ ### Back End Team
+  Nathaniel and Srdan
 
 # Wednesday
-## Frontend Team
-Nathaniel, Chris
+ ### Front End Team
+   Srdan and Jake
 
-## Backend Team
-Jake, Srdan
+ ### Back End Team
+   Chris and Nathaniel
 
 # Thursday
-## Frontend Team
-Chris, Jake
+ ### Front End Team
+   Nathaniel and Srdan
 
-## Backend Team
-Nathaniel, Srdan
+ ### Back End Team
+   Jake and Chris
 
 # Friday
-## Frontend Team
-Chris, Srdan
+ ### Front End Team
+   Chris and Nathaniel
 
-## Backend Team
-Nathaniel, Jake
+ ### Back End Team
+  Srdan and Jake
