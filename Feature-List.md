@@ -9,4 +9,6 @@ Bonus
 * Collections
 * Upvotes
 * Tags
+
+Double Bonus
 * Time travel
