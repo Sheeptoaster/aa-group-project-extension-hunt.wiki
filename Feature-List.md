@@ -6,4 +6,6 @@ Requirements
 
 Bonus
 * Adding extensions
-* Searching extensions
+* Collections
+* Upvotes
+* Tags
