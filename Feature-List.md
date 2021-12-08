@@ -19,3 +19,4 @@ Bonus
 
 Double Bonus
 * Time travel
+* Chat bubble
