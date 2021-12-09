@@ -4,6 +4,8 @@ Requirements
     1. Update
     1. Delete
 1. Profile Page (User page)
+    1. Create
+    1. Update
 1. Product Discussion (Comments)
     1. Create
     1. Read
