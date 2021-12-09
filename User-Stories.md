@@ -14,14 +14,13 @@
 ### Acceptance Criteria:
 > * Only the owner of a product should be able to edit a product.
 > * Only the owner should have the edit buttons displayed to them.
-> * Deleting a product should redirect you to the home page.
 
 ## Delete
 > * As an owner of a product, I should be able to delete any products that belong to me.
 
 ### Acceptance Criteria:
 > * Only the owner of a product should be able to delete a product.
-> * Only the owner should have the edit buttons displayed to them.
+> * Only the owner should have the delete buttons displayed to them.
 > * Deleting a product should redirect you to the home page.
 
 ## Profile Page
