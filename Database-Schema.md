@@ -6,9 +6,9 @@
 | lastName       | STRING(50) | NOT NULL |
 | userName       | STRING(50) | NOT NULL |
 | email          | STRING(50) | NOT NULL |
-| bio            | TEXT       | NOT NULL |
+| bio            | TEXT       |          |
 | hashedPassword | TEXT       | NOT NULL |
-| avatarUrl      | TEXT       | NOT NULL |
+| avatarUrl      | TEXT       |          |
 
 
 # Comments
