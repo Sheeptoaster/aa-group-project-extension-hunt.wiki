@@ -1,4 +1,4 @@
-# Products
+# Products Page
 ## Read
 > * As a user, I can see a list of 10+ products on the home page.
 
@@ -15,3 +15,7 @@
 > * Only the owner of a product should be able to edit or delete a product.
 > * Only the owner should have the edit or delete buttons displayed to them.
 > * Deleting a product should redirect you to the home page.
+
+## Profile Page
+### 
+> * 
