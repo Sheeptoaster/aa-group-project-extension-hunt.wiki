@@ -19,3 +19,32 @@
 ## Profile Page
 ### 
 > * 
+
+
+## Product Discussion
+Comments and ratings
+### Create
+> As a viewer of an extension, I should be able to leave a comment on a product to make my opinion known.
+
+#### Acceptance Criteria:
+
+### Read
+> As a viewer of an extension, I should be able to see what comments other users have made to learn what their opinions were.
+
+#### Acceptance Criteria:
+
+> As a viewer of an extension, I should be able to see the aggregated rating of the extension to know how the community received the extension as a whole.
+
+#### Acceptance Criteria:
+
+### Update
+> As a commenter on an extension, I should be able to edit my comment on a product to correct errors.
+
+#### Acceptance Criteria:
+
+### Delete
+> As a commenter on an extension, I should be able to remove my comments on a product to correct errors.
+
+#### Acceptance Criteria:
+
+## Search
