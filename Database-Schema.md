@@ -16,8 +16,8 @@
 |-------------|----------|----------------------|
 | id          | INT      | PK                   |
 | text        | TEXT     | NOT NULL             |
-| extensionId | INT      | NOT NULL             |
-| userId      | INT      | NOT NULL             |
+| extensionId | INT      | NOT NULL  (FK)       |
+| userId      | INT      | NOT NULL  (FK)       |
 | extensionId | INT      | FK -> Extensions(id) |
 | userId      | INT      | FK -> Users(id)      |
 
