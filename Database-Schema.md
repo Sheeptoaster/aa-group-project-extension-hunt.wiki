@@ -21,6 +21,13 @@
 | userId      | INT      | NOT NULL FK -> Users(id)      |
 
 # Extensions
+|             | Extensions |                          |
+|-------------|------------|--------------------------|
+| id          | INT        | PK                       |
+| rating      | INT        | NOT NULL                 |
+| name        | STRING(50) | NOT NULL                 |
+| description | TEXT       | NOT NULL                 |
+| ownerId     | INT        | NOT NULL FK -> Users(id) |
 
 # ExtensionCategories
 
