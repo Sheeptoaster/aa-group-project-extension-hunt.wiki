@@ -16,8 +16,8 @@
 |             | Comments |                               |
 |-------------|----------|-------------------------------|
 | id          | INT      | PK                            |
-| text        | TEXT     | NOT NULL FK -> Extensions(id) |
-| extensionId | INT      | NOT NULL  (FK)                |
+| text        | TEXT     | NOT NULL                      |
+| extensionId | INT      | NOT NULL FK -> Extensions(id) |
 | userId      | INT      | NOT NULL FK -> Users(id)      |
 
 # Extensions
