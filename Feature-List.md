@@ -17,6 +17,9 @@ Bonus
 * Upvotes
 * Tags
 * Roles table for admins/moderators
+* Password history
+* Replies
+* User ratings
 
 Double Bonus
 * Time travel
