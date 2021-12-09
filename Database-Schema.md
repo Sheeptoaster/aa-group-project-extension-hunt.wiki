@@ -12,6 +12,14 @@
 
 
 # Comments
+|             | Comments |                      |
+|-------------|----------|----------------------|
+| id          | INT      | PK                   |
+| text        | TEXT     | NOT NULL             |
+| extensionId | INT      | NOT NULL             |
+| userId      | INT      | NOT NULL             |
+| extensionId | INT      | FK -> Extensions(id) |
+| userId      | INT      | FK -> Users(id)      |
 
 # Extensions
 
