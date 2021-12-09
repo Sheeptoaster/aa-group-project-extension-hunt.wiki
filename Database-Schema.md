@@ -37,7 +37,7 @@
 | categoryId  | INT                 | NOT NULL FK -> Categories(id) |
 
 # Categories
-|      | ExtensionCategories |                               |
+|      |      Categories     |                               |
 |------|---------------------|-------------------------------|
 | id   | INT                 | PK                            |
 | name | STRING(50)          | NOT NULL FK -> Extensions(id) |
