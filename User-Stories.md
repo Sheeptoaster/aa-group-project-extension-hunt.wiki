@@ -34,6 +34,7 @@ Comments and ratings
 > As a viewer of an extension, I should be able to leave a comment on a product to make my opinion known.
 
 #### Acceptance Criteria:
+> * After submitting, comment should be drawn on page without reloading.
 
 ### Read
 > As a viewer of an extension, I should be able to see what comments other users have made to learn what their opinions were.
