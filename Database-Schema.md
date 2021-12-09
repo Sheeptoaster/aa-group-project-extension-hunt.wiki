@@ -1,6 +1,6 @@
 ![Database Overview](https://github.com/ntseng/w12-groupproject/blob/main/images/QuickDBD-Extension%20Hunt%20Diagram.png)
 # Users Table
-|                 Users                  |
+|                | Users      |          |
 |----------------|------------|----------|
 | id             | INT        | PK       |
 | firstName      | STRING(50) | NOT NULL |
@@ -13,7 +13,7 @@
 
 
 # Comments
-|              Comments                                  |
+|             |Comments  |                               |
 |-------------|----------|-------------------------------|
 | id          | INT      | PK                            |
 | text        | TEXT     | NOT NULL                      |
@@ -30,14 +30,14 @@
 | ownerId     | INT        | NOT NULL FK -> Users(id) |
 
 # ExtensionCategories
-|              ExtensionCategories                                  |
+|             | ExtensionCategories |                               |
 |-------------|---------------------|-------------------------------|
 | id          | INT                 | PK                            |
 | extensionId | INT                 | NOT NULL FK -> Extensions(id) |
 | categoryId  | INT                 | NOT NULL FK -> Categories(id) |
 
 # Categories
-|             Categories                                     |
+|      |      Categories     |                               |
 |------|---------------------|-------------------------------|
 | id   | INT                 | PK                            |
 | name | STRING(50)          | NOT NULL FK -> Extensions(id) |
