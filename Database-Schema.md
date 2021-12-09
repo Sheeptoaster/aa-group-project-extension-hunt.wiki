@@ -30,6 +30,10 @@
 | ownerId     | INT        | NOT NULL FK -> Users(id) |
 
 # ExtensionCategories
-
+|             | ExtensionCategories |                               |
+|-------------|---------------------|-------------------------------|
+| id          | INT                 | PK                            |
+| extensionId | INT                 | NOT NULL FK -> Extensions(id) |
+| categoryId  | INT                 | NOT NULL FK -> Categories(id) |
 
 # Categories
