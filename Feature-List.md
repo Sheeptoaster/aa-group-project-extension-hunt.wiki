@@ -27,3 +27,4 @@ Bonus
 Double Bonus
 * Time travel
 * Chat bubble
+* Deleting user accounts with soft-delete window
