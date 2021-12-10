@@ -1,4 +1,15 @@
 ## Products Page
+### Create
+#### As a user, I can list a new extension so others can find it.
+
+Acceptance Criteria:
+> * Only accessible to users that are logged in.
+> * Creation of extension requires a name and description, neither of which can be empty.
+> * Extension names should be unique.
+> * The server will simulate (randomly generate) a rating for the extension.
+> * Upon successful creation, will be listed in the owner's profile page.
+> * Upon successful creation, should redirect to the product's page.
+
 ### Read
 #### As a user, I can see a list of 10+ products on the home page.
 
