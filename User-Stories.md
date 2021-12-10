@@ -12,21 +12,41 @@
 > * As an owner of a product, I should be able to edit any products that belong to me.
 
 #### Acceptance Criteria:
+> * Only available to users who are logged in.
 > * Only the owner of a product should be able to edit a product.
 > * Only the owner should have the edit buttons displayed to them.
 
-## Delete
+### Delete
 > * As an owner of a product, I should be able to delete any products that belong to me.
 
-### Acceptance Criteria:
+#### Acceptance Criteria:
+> * Only available to users who are logged in.
 > * Only the owner of a product should be able to delete a product.
 > * Only the owner should have the delete buttons displayed to them.
 > * Deleting a product should redirect you to the home page.
 
-### Profile Page
-#### 
-> * 
+## Profile Page
+### Create 
+> As a newly signed-up user, I should have an empty profile page created for me to put my settings and info into.
 
+#### Acceptance Criteria:
+> * Only available to users who are *not* logged in.
+> * Password field should obscure characters, and require matching a confirm password field.
+
+
+### Read
+
+### Update
+> As a existing user, I should be able to change one or more details on my profile page so that those details are up to date.
+
+#### Acceptance Criteria:
+> * Only available to users who are logged in.
+> * Can only view UI and edit own page.
+> * Password field should obscure characters, and require matching a confirm password field.
+> * Asks user if they want to confirm they want to make changes in a new popup (summarizing changed values) before submitting.
+> * After submitting, user should be redirected to profile page to view newly changed details.
+
+### Delete
 
 ## Product Discussion
 Comments and ratings
@@ -34,6 +54,7 @@ Comments and ratings
 > As a viewer of an extension, I should be able to leave a comment on a product to make my opinion known.
 
 #### Acceptance Criteria:
+> * Only available to users who are logged in.
 > * After submitting, comment should be drawn on page without reloading.
 
 ### Read
@@ -44,15 +65,21 @@ Comments and ratings
 > As a viewer of an extension, I should be able to see the aggregated rating of the extension to know how the community received the extension as a whole.
 
 #### Acceptance Criteria:
+> * Aggregated score should change if value changes in database
 
 ### Update
 > As a commenter on an extension, I should be able to edit my comment on a product to correct errors.
 
 #### Acceptance Criteria:
+> * Only available to users who are logged in.
+> * Only the writer of the comment should see the UI for and be allowed to update comments.
 
 ### Delete
 > As a commenter on an extension, I should be able to remove my comments on a product to correct errors.
 
 #### Acceptance Criteria:
+> * Only available to users who are logged in.
+> * Only the writer of the comment should see the UI for and be allowed to delete comments.
+>    * Future functionality: the extension owner, and moderators are also allowed to delete comments
 
 ## Search
