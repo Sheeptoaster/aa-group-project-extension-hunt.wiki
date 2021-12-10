@@ -88,3 +88,4 @@ Acceptance Criteria:
 > * Using the search feature I should be able to search for users or extensions.
 > * The search feature should not show false results or duplicates. 
 > * The search feature will be available regardless of login status.
+> * The search will display only the first 20 search results. 
