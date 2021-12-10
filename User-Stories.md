@@ -85,3 +85,4 @@ Acceptance Criteria:
 #### As a user searching for a particular extension, I should be able to navigate to a page that shows extensions that may match my search terms so I don't have to remember the exact name or url of an extension.
 
 Acceptance Criteria:
+> * Using the search feature I should be able to search for users or extensions.
