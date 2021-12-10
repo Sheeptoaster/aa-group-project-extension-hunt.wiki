@@ -15,6 +15,7 @@ Acceptance Criteria:
 > * Only available to users who are logged in.
 > * Only the owner of a product should be able to edit a product.
 > * Only the owner should have the edit buttons displayed to them.
+> * On successful Product update, user should be redirected to that Product's Page.
 
 ### Delete
 #### As an owner of a product, I should be able to delete any products that belong to me.
