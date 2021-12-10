@@ -33,7 +33,8 @@ Acceptance Criteria:
 Acceptance Criteria:
 > * Only available to users who are *not* logged in.
 > * Password field should obscure characters, and require matching a confirm password field.
-
+> * On successful Sign-Up, User should be redirected to Home Page.
+> * When User signs up, there will be validation check to ensure unique email and username values.
 
 ### Read
 
