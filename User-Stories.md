@@ -81,3 +81,7 @@ Acceptance Criteria:
 >    * Future functionality: the extension owner, and moderators are also allowed to delete comments
 
 ## Search
+### Read
+#### As a user searching for a particular extension, I should be able to navigate to a page that shows extensions that may match my search terms so I don't have to remember the exact name or url of an extension.
+
+Acceptance Criteria:
