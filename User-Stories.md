@@ -36,6 +36,11 @@ Acceptance Criteria:
 
 ### Read
 
+Acceptance Criteria:
+> * As a browsing user, I should be able to see profile page's of myself, and other users.
+> * Profile Page will display extensions owned by User.
+> * Profile Page will display User Bio and the User Avatar Image.
+
 ### Update
 #### As a existing user, I should be able to change one or more details on my profile page so that those details are up to date.
 
