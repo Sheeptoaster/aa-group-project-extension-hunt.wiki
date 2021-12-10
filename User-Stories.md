@@ -59,6 +59,9 @@ Acceptance Criteria:
 #### As a viewer of an extension, I should be able to see what comments other users have made to learn what their opinions were.
 
 Acceptance Criteria:
+> * Display all comments in order of date posted.
+> * Should only display comments relevant to extension.
+> * Should be visible to all users regardless of login status.
 
 #### As a viewer of an extension, I should be able to see the aggregated rating of the extension to know how the community received the extension as a whole.
 
