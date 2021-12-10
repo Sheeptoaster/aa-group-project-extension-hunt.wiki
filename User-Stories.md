@@ -1,6 +1,6 @@
 ## Products Page
 ### Read
-> * As a user, I can see a list of 10+ products on the home page.
+#### As a user, I can see a list of 10+ products on the home page.
 
 Acceptance Criteria:
 > * There should be a nav link to the home page which displays products.
@@ -9,7 +9,7 @@ Acceptance Criteria:
 > * Each product should have a link to the individual product page i.e(product/:id).
 
 ### Update
-> * As an owner of a product, I should be able to edit any products that belong to me.
+#### As an owner of a product, I should be able to edit any products that belong to me.
 
 Acceptance Criteria:
 > * Only available to users who are logged in.
@@ -17,7 +17,7 @@ Acceptance Criteria:
 > * Only the owner should have the edit buttons displayed to them.
 
 ### Delete
-> * As an owner of a product, I should be able to delete any products that belong to me.
+#### As an owner of a product, I should be able to delete any products that belong to me.
 
 Acceptance Criteria:
 > * Only available to users who are logged in.
@@ -37,7 +37,7 @@ Acceptance Criteria:
 ### Read
 
 ### Update
-> As a existing user, I should be able to change one or more details on my profile page so that those details are up to date.
+#### As a existing user, I should be able to change one or more details on my profile page so that those details are up to date.
 
 Acceptance Criteria:
 > * Only available to users who are logged in.
@@ -49,31 +49,31 @@ Acceptance Criteria:
 ## Product Discussion
 Comments and ratings
 ### Create
-> As a viewer of an extension, I should be able to leave a comment on a product to make my opinion known.
+#### As a viewer of an extension, I should be able to leave a comment on a product to make my opinion known.
 
 Acceptance Criteria:
 > * Only available to users who are logged in.
 > * After submitting, comment should be drawn on page without reloading.
 
 ### Read
-> As a viewer of an extension, I should be able to see what comments other users have made to learn what their opinions were.
+#### As a viewer of an extension, I should be able to see what comments other users have made to learn what their opinions were.
 
 Acceptance Criteria:
 
-> As a viewer of an extension, I should be able to see the aggregated rating of the extension to know how the community received the extension as a whole.
+#### As a viewer of an extension, I should be able to see the aggregated rating of the extension to know how the community received the extension as a whole.
 
 Acceptance Criteria:
 > * Aggregated score should change if value changes in database
 
 ### Update
-> As a commenter on an extension, I should be able to edit my comment on a product to correct errors.
+#### As a commenter on an extension, I should be able to edit my comment on a product to correct errors.
 
 Acceptance Criteria:
 > * Only available to users who are logged in.
 > * Only the writer of the comment should see the UI for and be allowed to update comments.
 
 ### Delete
-> As a commenter on an extension, I should be able to remove my comments on a product to correct errors.
+#### As a commenter on an extension, I should be able to remove my comments on a product to correct errors.
 
 Acceptance Criteria:
 > * Only available to users who are logged in.
