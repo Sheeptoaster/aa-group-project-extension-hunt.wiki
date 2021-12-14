@@ -5,8 +5,8 @@
 | id             | INT        | PK       |
 | firstName      | STRING(50) | NOT NULL |
 | lastName       | STRING(50) | NOT NULL |
-| userName       | STRING(50) | NOT NULL |
-| email          | STRING(50) | NOT NULL |
+| username       | STRING(50) | NOT NULL |
+| email          | STRING(100)| NOT NULL |
 | bio            | TEXT       |          |
 | hashedPassword | TEXT       | NOT NULL |
 | avatarUrl      | TEXT       |          |
@@ -16,7 +16,7 @@
 |             |Comments  |                               |
 |-------------|----------|-------------------------------|
 | id          | INT      | PK                            |
-| text        | TEXT     | NOT NULL                      |
+| content     | TEXT     | NOT NULL                      |
 | extensionId | INT      | NOT NULL FK -> Extensions(id) |
 | userId      | INT      | NOT NULL FK -> Users(id)      |
 
@@ -24,10 +24,11 @@
 |             | Extensions |                          |
 |-------------|------------|--------------------------|
 | id          | INT        | PK                       |
-| rating      | INT        | NOT NULL                 |
+| upvotes     | INT        | NOT NULL                 |
 | name        | STRING(50) | NOT NULL                 |
-| description | TEXT       | NOT NULL                 |
+| description | TEXT       |                          |
 | ownerId     | INT        | NOT NULL FK -> Users(id) |
+| iconURL     | STRING     |                          |
 
 # ExtensionCategories
 |             | ExtensionCategories |                               |
@@ -37,7 +38,7 @@
 | categoryId  | INT                 | NOT NULL FK -> Categories(id) |
 
 # Categories
-|      |      Categories     |                               |
-|------|---------------------|-------------------------------|
-| id   | INT                 | PK                            |
-| name | STRING(50)          | NOT NULL FK -> Extensions(id) |
+|      |      Categories     |          |
+|------|---------------------|----------|
+| id   | INT                 | PK       |
+| name | STRING(50)          | NOT NULL |
