@@ -17,15 +17,15 @@
    Chris and Nathaniel
 
 # Thursday
- ### Front End Team
-   Nathaniel and Srdan
+ ### Team 1
+   Chris and Srdan
 
- ### Back End Team
-   Jake and Chris
+ ### Team 2
+   Jake and Nathaniel
 
 # Friday
- ### Front End Team
+ ### Team 1
    Chris and Nathaniel
 
- ### Back End Team
+ ### Team 2
   Srdan and Jake
