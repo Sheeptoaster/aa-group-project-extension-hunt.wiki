@@ -1,4 +1,4 @@
-![Database Overview](https://github.com/ntseng/w12-groupproject/blob/main/images/QuickDBD-Extension%20Hunt%20Diagram.png)
+![Database Overview](https://github.com/ntseng/w12-groupproject/blob/main/public/images/QuickDBD-Extension%20Hunt%20Diagram.png)
 # Users Table
 |                | Users      |          |
 |----------------|------------|----------|
