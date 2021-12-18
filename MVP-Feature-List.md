@@ -13,7 +13,7 @@ Requirements
     1. Read
     1. ~~Update~~
     1. ~~Delete~~
-1. Search (Users or Products) ~~
+1. ~~Search (Users or Products)~~
 
 Bonus
 * Adding extensions
