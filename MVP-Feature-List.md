@@ -16,10 +16,10 @@ Requirements
 1. ~~Search (Users or Products)~~
 
 Bonus
-* Adding extensions
+- [x] Adding extensions
 * Collections
-* Upvotes
-* Tags
+- [x] Upvotes
+- [x] Tags
 * Roles table for admins/moderators
 * Password history
 * Replies
