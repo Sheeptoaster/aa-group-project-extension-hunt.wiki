@@ -3,7 +3,7 @@ Requirements
     1. Create 
     1. Read 
     1. Update 
-    1. ~~Delete~~
+    1. Delete
 1. Profile Page (User page)
     1. Create 
     1. Read 
