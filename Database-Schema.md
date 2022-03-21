@@ -1,7 +1,7 @@
 
-![Extension Hunt](https://user-images.githubusercontent.com/6503151/158205372-7dd79c8e-5735-4edc-a3d6-236fb2559107.png)
+![Extension Hunt (1)](https://user-images.githubusercontent.com/6503151/159335142-f6284b51-57c4-4795-9580-1e13356954ec.png)
 
-# Users Table
+# Users
 |                | Users      |          |
 |----------------|------------|----------|
 | id             | INT        | PK       |
@@ -38,6 +38,15 @@
 | extensionImg | TEXT       |                          |
 | createdAt    | TIMESTAMP  | NOT NULL                 |
 | updatedAt    | TIMESTAMP  | NOT NULL                 |
+
+# ExtensionUpvotes
+|             | ExtensionUpvotes |                               |
+|-------------|------------------|-------------------------------|
+| id          | INT              | PK                            |
+| extensionId | INT              | NOT NULL FK -> Extensions(id) |
+| userId      | INT              | NOT NULL FK -> Users(id)      |
+| createdAt   | TIMESTAMP        | NOT NULL                      |
+| updatedAt   | TIMESTAMP        | NOT NULL                      |
 
 # ExtensionCategories
 |             | ExtensionCategories |                               |
